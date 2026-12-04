@@ -1,0 +1,70 @@
+{
+    "categories": [
+        { "id": "hep", "name": "HEP", "description": "Clubs under Hal Ehwal Pelajar (Placeholder)" },
+        { "id": "faculty", "name": "Faculty", "description": "Faculty-based student clubs (Placeholder)" },
+        { "id": "ppki", "name": "PPKI", "description": "Kelab PPKI" },
+        { "id": "anak-negeri", "name": "Kelab Anak Negeri", "description": "State-based student associations" },
+        { "id": "mpp", "name": "MPP", "description": "Majlis Perwakilan Pelajar — view programs directly", "directToEvents": true }
+    ], 
+    
+    "clubs": [
+        {
+            "id": 1,
+            "name": "PEMINSA",
+            "categoryId": "anak-negeri",
+            "logo": "[suspicious link removed]",
+            "description": "Placeholder description for PEMINSA under Kelab Anak Negeri.",
+            "contact": "peminsa@example.edu.my"
+        },
+        { 
+            "id": 2, "name": "Kelab Sukarelawan",
+            "categoryId": "hep", "logo": "[suspicious link removed]",
+            "description": "Placeholder description for Kelab Sukarelawan.",
+            "contact": "sukarelawan@example.edu.my" },
+        {
+            "id": 3, "name": "Kelab IT",
+            "categoryId": "faculty",
+            "logo": "[suspicious link removed]",
+            "description": "Placeholder description for Kelab IT.",
+            "contact": "kelabit@example.edu.my"
+        },
+        {
+            "id": 4,
+            "name": "Kelab PPKI",
+            "categoryId": "ppki",
+            "logo": "[suspicious link removed]",
+            "description": "Placeholder description for Kelab PPKI.",
+            "contact": "ppki@example.edu.my"
+        },
+        {
+            "id": 5,
+            "name": "MPP",
+            "categoryId": "mpp",
+            "logo": "[suspicious link removed]",
+            "description": "Majlis Perwakilan Pelajar.",
+            "contact": "mpp@example.edu.my"
+        }
+    ],
+    "events": [
+        {
+            "id": 1,
+            "clubId": 1,
+            "name": "Program Patriotik",
+            "poster": "[suspicious link removed]",
+            "venue": "Placeholder Venue",
+            "date": "2026-12-10",
+            "details": "Placeholder details about what the program offers.",
+            "registration": "https://example.com/register"
+        },
+        {
+            "id": 2,
+            "clubId": 5,
+            "name": "MPP Leadership Townhall (Placeholder)",
+            "poster": "[suspicious link removed]",
+            "venue": "Placeholder Hall",
+            "date": "2026-12-12",
+            "details": "Placeholder details for an MPP program.",
+            "registration": "[suspicious link removed]"
+        }
+    ]
+}

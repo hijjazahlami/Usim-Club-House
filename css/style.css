@@ -1,0 +1,190 @@
+*
+{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: system-ui, -apple-system, sans-serif;
+    background: #f5f7fa;
+    color: #1f2937;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 1.25rem;
+}
+
+.site-header {
+    background: #0f4c81;
+    color: #ffffff;
+    padding: 2rem 0;
+    margin-bottom: 2rem;
+}
+
+.back-link {
+    color: #dbeafe;
+    text-decoration: none;
+    font-size: 0.95rem;
+}
+
+.section {
+    margin-bottom: 2.5rem;
+}
+     
+.section h2 {
+    margin-bottom: 1rem;
+    font-size: 1.4rem;
+}
+
+/* Moving Logo Carousel */
+ .carousel-wrapper {
+    overflow: hidden;
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 1.25rem 0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.carousel-track {
+    display: flex;
+    gap: 2rem;
+    width: max-content;
+    animation: scroll-logos 22s linear infinite;
+}
+
+.carousel-wrapper:hover .carousel-track {
+    animation-play-state: paused;
+}
+
+@keyframes scroll-logos {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+
+.carousel-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: #1f2937;
+    min-width: 120px;
+}
+
+.carousel-item img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid #e5e7eb;
+    margin-bottom: 0.5rem;
+}
+
+.carousel-item span {
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-align: center;
+}
+
+/* Category &amp; Club Grids */
+.category-grid,
+.club-grid,
+.event-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 1.25rem;
+}
+
+.category-card,
+.club-tile,
+.event-card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 1.25rem;
+    text-decoration: none;
+    color: inherit;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.category-card:hover,
+ .club-tile:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+.club-tile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.club-tile img {
+    width: 110px;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 0.75rem;
+}
+
+/* Club Profile &amp; Events */
+.club-profile {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    align-items: center;
+    background: #ffffff;
+    padding: 1.5rem;
+    border-radius: 12px;
+    margin-bottom: 2rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.club-profile-logo {
+    width: 130px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 14px;
+}
+
+.event-card {
+    padding: 0;
+    overflow: hidden;
+}
+
+.event-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.event-body {
+    padding: 1.25rem;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 0.75rem;
+    padding: 0.5rem 1rem;
+    background: #0f4c81;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+.search-bar {
+    margin-bottom: 1.25rem;
+}
+
+.search-bar input {
+    width: 100%;
+    max-width: 360px;
+    padding: 0.6rem 0.9rem;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 0.95rem;
+}
