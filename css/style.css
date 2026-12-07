@@ -188,3 +188,22 @@ body {
     border-radius: 8px;
     font-size: 0.95rem;
 }
+
+.past-event-card {
+    opacity: 0.85;
+}
+
+.past-event-card img {
+    filter: grayscale(25%);
+}
+
+.badge-past {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #4b5563;
+    background: #e5e7eb;
+    padding: 0.2rem 0.55rem;
+    border-radius: 999px;
+    margin-bottom: 0.5rem;
+}
