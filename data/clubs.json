@@ -12,7 +12,7 @@
             "id": 1,
             "name": "MAJU",
             "categoryId": "anak-negeri",
-            "logo": "images/maju.png",
+            "logo": "images/clubs/maju.png",
             "description": "Persatuan Mahasiswa Anak Johor USIM (MAJU) is the student association for students from Johor studying at Universiti Sains Islam Malaysia (USIM). Running under the motto \"MAJU USIM Demi Maju Johor\" it connects Johor students on campus, builds ties with students from other universities, and supports state-linked youth initiatives.",
             "contact": "anakjohorusim@gmail.com"
         },
@@ -20,7 +20,7 @@
             "id": 2,
             "name": "Kelab Debat USIM",
             "categoryId": "hep",
-            "logo": "images/kelabdebat.png",
+            "logo": "images/clubs/kelabdebat.png",
             "description": "Kelab Debat USIM is the student debating and public speaking club at USIM, focusing on competitive debate, public speaking (pidato), and event organization.",
             "contact": "https://www.instagram.com/kelabdebatusimofficial/"
         },
@@ -28,7 +28,7 @@
             "id": 3,
             "name": "Permata",
             "categoryId": "anak-negeri",
-            "logo": "images/permata.png",
+            "logo": "images/clubs/permata.png",
             "description": "PERMATA USIM (Persatuan Mahasiswa Anak Terengganu) is a student association based at USIM’s Nilai, serving as a unifying body for Terengganu-born undergraduates",
             "contact": "https://www.instagram.com/permata_usim/"
         },
@@ -36,7 +36,7 @@
             "id": 4,
             "name": "UKP",
             "categoryId": "ppki",
-            "logo": "images/ukp.png",
+            "logo": "images/clubs/ukp.png",
             "description": "Urus Setia Kokurikulum Pelajar (UKP) USIM is the official student secretariat operating under the Pusat Pembangunan Kemahiran Insaniah (PPKI) (Center for Soft Skills Development) at Universiti Sains Islam Malaysia.",
             "contact": "pengarah.ppki@usim.edu.my"
         },
@@ -44,7 +44,7 @@
             "id": 5,
             "name": "Sekrefast",
             "categoryId": "faculty",
-            "logo": "images/sekrefast.png",
+            "logo": "images/clubs/sekrefast.png",
             "description": "SekreFaST USIM (Sekretariat Pelajar Fakulti Sains dan Teknologi, Universiti Sains Islam Malaysia) is the official faculty-level student representative body for undergraduates in the Faculty of Science and Technology (FST) at USIM.",
             "contact": "usimsekrefast@gmail.com"
         },
@@ -52,7 +52,7 @@
             "id": 6,
             "name": "SKM USIM",
             "categoryId": "hep",
-            "logo": "images/skm.png",
+            "logo": "images/clubs/skm.png",
             "description": "Sekretariat Kesukarelawanan Mahasiswa (SKM) USIM is the main student volunteerism secretariat at Universiti Sains Islam Malaysia, dedicated to cultivating a culture of social responsibility, empathy, and community service among undergraduates.",
             "contact": "skm.usim@gmail.com"
         },
@@ -60,7 +60,7 @@
             "id": 7,
             "name": "UNESCO USIM",
             "categoryId": "ppki",
-            "logo": "images/unesco.png",
+            "logo": "images/clubs/unesco.png",
             "description": "Kelab UNESCO USIM (United Nations Educational, Scientific and Cultural Organization Club, Universiti Sains Islam Malaysia) is a student organization registered under USIM's Pusat Pembangunan Kemahiran Insaniah (PPKI) that champions global citizenship, sustainability, cultural heritage, and community empowerment.",
             "contact": "unescousim20@gmail.com"
         },
@@ -68,7 +68,7 @@
             "id": 8,
             "name": "SRM USIM",
             "categoryId": "hep",
-            "logo": "images/srm.png",
+            "logo": "images/clubs/srm.png",
             "description": "Sekretariat Rakan Muda (SRM) USIM is a student organization established at Universiti Sains Islam Malaysia in collaboration with Malaysia's Ministry of Youth and Sports (KBS). Acting as the university chapter of the national Rakan Muda youth development initiative, SRM USIM serves as an active platform to empower undergraduates through healthy lifestyles, leadership, volunteerism, and national unity.",
             "contact": "skm.usim@gmail.com"
         }
