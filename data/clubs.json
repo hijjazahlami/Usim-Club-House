@@ -3,7 +3,7 @@
         { "id": "hep", "name": "HEP", "description": "Clubs under Hal Ehwal Pelajar (Placeholder)" },
         { "id": "faculty", "name": "Faculty", "description": "Faculty-based student clubs (Placeholder)" },
         { "id": "ppki", "name": "PPKI", "description": "Kelab PPKI" },
-        { "id": "anak-negeri", "name": "Kelab Anak Negeri", "description": "State-based student associations" }
+        { "id": "anak-negeri", "name": "Kelab Malaysiaku", "description": "State-based student associations" }
     ], 
     
     "clubs": [
