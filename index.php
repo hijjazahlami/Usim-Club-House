@@ -21,24 +21,22 @@ $clubs = $data['clubs'] ?? [];
     </header>
 
     <main class="container">
-        <!-- Moving Club Logo Carousel -->
-        <section class="section">
-            <h2>All Clubs</h2>
-            <div class="carousel-wrapper" id="logoCarousel">
-                <div class="carousel-track">
+        <!-- Moving announcement Carousel -->
+        <section class="announcement-section">
+            <div class="announcement-wrapper" >
+                <div class="announcement-track">
                     <?php
                     // Duplicate list once for a seamless infinite loop
-                    $loopClubs = array_merge($clubs, $clubs);
-                    foreach ($loopClubs as $club):
+                    $loopAnnouncement = array_merge($annnouncement, $announcement);
+                    foreach ($loopAnnouncements as $announcement):
                     ?>
-                        <a href="club.php?id=<?= urlencode($club['id']) ?>" class="carousel-item" title="<?= htmlspecialchars($club['name']) ?>">
-                            <img src="<?= htmlspecialchars($club['logo']) ?>" alt="<?= htmlspecialchars($club['name']) ?> logo">
-                            <span><?= htmlspecialchars($club['name']) ?></span>
-                        </a>
-                    <?php endforeach; ?>
-                </div>
-            </div>
-        </section>
+                       <span class="announcement-item">
+                            <?= htmlspecialchars($announcement['title']) ?>
+                </span>
+            <?php endforeach; ?>
+        </div>
+    </div>
+</section>
 
         <!-- Club & Association Categories -->
         <section class="section">
