@@ -19,6 +19,16 @@ $clubs = $data['clubs'] ?? [];
             <p>Discover USIM clubs, associations, and upcoming events in one place.</p>
         </div>
     </header>
+<header class="site-header">
+  <div class="container header-content">
+    <img src="images/logousim.png" alt="USIM Logo" class="site-logo">
+    <div class="header-text">
+      <h1>USIM Club House</h1>
+      <p>Discover USIM clubs, associations, and upcoming events in one place.</p>
+    </div>
+  </div>
+</header>
+
 
     <main class="container">
         <!-- Moving Club Logo Carousel -->
