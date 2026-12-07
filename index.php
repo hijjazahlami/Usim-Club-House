@@ -14,9 +14,26 @@ $clubs = $data['clubs'] ?? [];
 </head>
 <body>
     <header class="site-header">
-        <div class="container">
-            <h1>USIM Club House</h1>
-            <p>Discover USIM clubs, associations, and upcoming events in one place.</p>
+        <div class="container navbar">
+            <!-- Left: USIM Logo -->
+            <a href="index.php" class="brand-logo">
+                <img src="images/logousim.png" alt="Universiti Sains Islam Malaysia">
+            </a>
+
+            <!-- Right: Navigation Links + Search Icon -->
+            <nav class="nav-links">
+                <a href="#about-usim">ABOUT USIM</a>
+                <a href="#admission">ADMISSION</a>
+                <a href="#kehidupan-kampus">CAMPUS LIFE</a>
+                <a href="#research">RESEARCH</a>
+                <a href="#alumni">ALUMNI</a>
+                <a href="#search" class="nav-search" aria-label="Search">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                </a>
+            </nav>
         </div>
     </header>
 

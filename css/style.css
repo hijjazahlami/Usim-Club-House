@@ -24,10 +24,48 @@ body {
 }
 
 .site-header {
-    background: #0f4c81;
-    color: #ffffff;
-    padding: 1rem 0;
+    background: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+    padding: 0.9rem 0;
     margin-bottom: 2rem;
+} 
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem; flex-wrap: wrap;
+} 
+
+.brand-logo img {
+    height: 52px;
+    width: auto;
+    display: block;
+} 
+     
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 1.75rem;
+    flex-wrap: wrap;
+} 
+         
+.nav-links a {
+    color: #0f4c81;
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    transition: opacity 0.15s ease;
+}
+                 
+.nav-links a:hover {
+    opacity: 0.75;
+} 
+                     
+.nav-search {
+    display: inline-flex;
+    align-items: center;
 }
 
 .site-logo {
