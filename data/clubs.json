@@ -20,9 +20,10 @@
             "id": 2,
             "name": "Kelab Debat USIM",
             "categoryId": "hep",
-            "logo": "images/keklabdebat.png",
+            "logo": "images/kelabdebat.png",
             "description": "Kelab Debat USIM is the student debating and public speaking club at USIM, focusing on competitive debate, public speaking (pidato), and event organization.",
-            "contact": "https://www.instagram.com/kelabdebatusimofficial/" },
+            "contact": "https://www.instagram.com/kelabdebatusimofficial/"
+        },
         {
             "id": 3,
             "name": "Permata",
