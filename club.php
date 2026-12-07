@@ -10,8 +10,17 @@ foreach ($data['clubs'] ?? [] as $c) {
     }
 }
 
+// 1. REPLACED $clubEvents LINE WITH UPCOMING & PAST FILTERING/SORTING:
 $clubEvents = array_values(array_filter($data['events'] ?? [], fn($e) => (int)$e['clubId'] === $clubId));
-?>;
+
+$today = date('Y-m-d');
+$upcomingEvents = array_values(array_filter($clubEvents, fn($e) => ($e['date'] ?? '') >= $today));
+$pastEvents = array_values(array_filter($clubEvents, fn($e) => ($e['date'] ?? '') < $today));
+
+// Sort upcoming soonest-first, and past most-recent-first
+usort($upcomingEvents, fn($a, $b) => strcmp($a['date'], $b['date']));
+usort($pastEvents, fn($a, $b) => strcmp($b['date'], $a['date']));
+?>
 
 <!DOCTYPE html>
 <html lang="en">
@@ -44,13 +53,14 @@ $clubEvents = array_values(array_filter($data['events'] ?? [], fn($e) => (int)$e
                 </div>
             </section>
 
+            <!-- 2. REPLACED THE SINGLE <section> WITH UPCOMING & PAST SECTIONS: -->
             <section class="section">
-                <h2>Programs &amp; Events</h2>
-                <?php if (empty($clubEvents)): ?>
+                <h2>Upcoming Programs &amp; Events</h2>
+                <?php if (empty($upcomingEvents)): ?>
                     <p>No upcoming events listed yet.</p>
                 <?php else: ?>
                     <div class="event-grid">
-                        <?php foreach ($clubEvents as $event): ?>
+                        <?php foreach ($upcomingEvents as $event): ?>
                             <article class="event-card">
                                 <img src="<?= htmlspecialchars($event['poster']) ?>" alt="<?= htmlspecialchars($event['name']) ?> poster">
                                 <div class="event-body">
@@ -59,6 +69,27 @@ $clubEvents = array_values(array_filter($data['events'] ?? [], fn($e) => (int)$e
                                     <p><strong>Venue:</strong> <?= htmlspecialchars($event['venue']) ?></p>
                                     <p><?= htmlspecialchars($event['details']) ?></p>
                                     <a href="<?= htmlspecialchars($event['registration']) ?>" target="_blank" rel="noopener" class="btn">Register</a>
+                                </div>
+                            </article>
+                        <?php endforeach; ?>
+                    </div>
+                <?php endif; ?>
+            </section>
+
+            <section class="section">
+                <h2>Past Events</h2>
+                <?php if (empty($pastEvents)): ?>
+                    <p>No past events recorded.</p>
+                <?php else: ?>
+                    <div class="event-grid">
+                        <?php foreach ($pastEvents as $event): ?>
+                            <article class="event-card">
+                                <img src="<?= htmlspecialchars($event['poster']) ?>" alt="<?= htmlspecialchars($event['name']) ?> poster">
+                                <div class="event-body">
+                                    <h3><?= htmlspecialchars($event['name']) ?></h3>
+                                    <p><strong>Date:</strong> <?= htmlspecialchars($event['date']) ?></p>
+                                    <p><strong>Venue:</strong> <?= htmlspecialchars($event['venue']) ?></p>
+                                    <p><?= htmlspecialchars($event['details']) ?></p>
                                 </div>
                             </article>
                         <?php endforeach; ?>
