@@ -17,14 +17,34 @@ body {
     margin: 0 auto;
     padding: 0 1.25rem;
 }
+.header-content {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
 
 .site-header {
     background: #0f4c81;
     color: #ffffff;
-    padding: 2rem 0;
+    padding: 1rem 0;
     margin-bottom: 2rem;
 }
 
+.site-logo {
+  height: 48px; 
+  width: auto;
+  object-fit: contain;
+}
+
+.header-text h1 {
+  font-size: 1.5rem; 
+  line-height: 1.2;
+}
+
+.header-text p {
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
 .back-link {
     color: #dbeafe;
     text-decoration: none;
