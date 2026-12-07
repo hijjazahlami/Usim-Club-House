@@ -168,20 +168,61 @@
             "id": 10,
             "clubId": 6,
             "name": "Dream On Run 2026",
-            "poster": "images/events/permata3.jpg",
-            "venue": "Putrajaya Adventure Park",
-            "date": "2026-07-12",
-            "details": "Program Siswa Xtream: Cabaran Berani dan Aktif, sebuah program yang direka khas untuk membina keberanian, semangat kerjasama, kepimpinan serta ketahanan fizikal dan mental melalui pelbagai aktiviti lasak yang menyeronokkan.",
+            "poster": "images/events/skm1.jpg",
+            "venue": "Universiti Sains Islam Malaysia (USIM)",
+            "date": "2026-12-19",
+            "details": "Close the assignment tabs, take a break from work and join Dream On Run 2026 with your classmates, colleagues, friends and family!",
+            "registration": "https://forms.gle/FjGztuu3YhisTqHV8"
+        },
+        {
+            "id": 11,
+            "clubId": 6,
+            "name": "Sea-Nergi Kita",
+            "poster": "images/events/skm2.jpg",
+            "venue": "Pantai Blue Lagoon, Port Dickson",
+            "date": "2026-06-07",
+            "details": "Exco Khidmat Masyarakat telah menganjurkan program yang bertempat di Pantai Blue Lagoon, Port Dickson dengan penyertaan seramai 27 orang peserta. Melalui program ini, para peserta berganding bahu menjalankan aktiviti *mengutip sampah di sekitar kawasan pantai serta mengasingkan sampah mengikut kelas masing-masing*. Aktiviti yang memupuk kesedaran dan rasa tanggungjawab dalam kalangan peserta terhadap kepentingan memelihara alam sekitar. Program ini juga menjadi salah satu usaha dalam menggalakkan amalan pengurusan sisa yang lebih teratur serta membudayakan semangat kesukarelawanan dalam kalangan mahasiswa.",
             "registration": ""
         },
         {
-            
+            "id": 12,
+            "clubId": 6,
+            "name": "Training Of Volunteers 4.0",
+            "poster": "images/events/skm3.jpg",
+            "venue": "Surau Raudhah Al-Mukhlisin, Desa Jati, Nilai",
+            "date": "2026-07-10",
+            "details": "Sekretariat Kesukarelawanan Mahasiswa (SKM) melalui Exco Briged Kesukarelawanan dengan kerjasama Badan Bukan Kerajaan (NGO) iaitu _Volunteering Malaysia Trip_ telah menganjurkan program _Training Of Volunteers 4.0_yang bertempat di Surau Raudah Al-Mukhlisin, Desa Jati. Program ini bertujuan bagi memperkukuh pengetahuan, kemahiran serta semangat kesukarelawanan dalam kalangan peserta sebagai persediaan untuk melaksanakan tugasan dengan lebih berkesan dan profesional.",
+            "registration": ""
         },
         {
-            
+            "id": 13,
+            "clubId": 6,
+            "name": "Plogging Merdeka X GEMA",
+            "poster": "images/events/skm4.jpg",
+            "venue": "Dataran Seremban, Negeri Sembilan",
+            "date": "2026-08-31",
+            "details": "Program ini merupakan satu inisiatif kesukarelawanan yang menggabungkan aktiviti riadah dan kutipan sampah dalam usaha meningkatkan kesedaran masyarakat terhadap kepentingan menjaga kebersihan serta kelestarian alam sekitar, di samping menyemarakkan semangat patriotisme bersempena sambutan Hari Kebangsaan.",
+            "registration": ""
         },
         {
-            
+            "id": 14,
+            "clubId": 8,
+            "name": "Masjid First, Litar Next",
+            "poster": "images/events/srm1.jpg",
+            "venue": "Masjid Sri Sendayan & X Park Sendayan",
+            "date": "2026-07-04",
+            "details": "Program Masjid First, Litar Next telah berjaya dilaksanakan dengan menggabungkan pengisian, aktiviti dan pengalaman yang bermakna dalam satu perjalanan. Program dimulakan dengan kunjungan ke Masjid Sri Sendayan, sebelum diteruskan dengan pelbagai aktiviti menarik di X Park Sendayan.",
+            "registration": ""
+        },
+        {
+            "id": 15,
+            "clubId": 8,
+            "name": "Olek Godang E-Sport 2026",
+            "poster": "images/events/srm2.jpg",
+            "venue": "Astaka Perdana, Olek Godang, USIM",
+            "date": "2026-10-25",
+            "details": "Majlis Perwakilan Pelajar (MPP) USIM dan Sekretariat Rakan Muda (SRM) USIM membawakan OLEK GODANG E-SPORTS 2026, sebuah pertandingan e-sport yang membuka peluang kepada para peserta untuk menunjukkan kemahiran dan bersaing dalam Mobile Legends: Bang Bang dan eFootball.",
+            "registration": ""
         }
     ]
 }
