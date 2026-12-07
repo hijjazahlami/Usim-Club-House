@@ -77,22 +77,22 @@
         {
             "id": 1,
             "clubId": 1,
-            "name": "Program Patriotik",
+            "name": "Titipan Ilmu Anak - Anak SPM",
             "poster": "[suspicious link removed]",
-            "venue": "Placeholder Venue",
-            "date": "2026-12-10",
-            "details": "Placeholder details about what the program offers.",
-            "registration": "https://example.com/register"
+            "venue": "Kampung Plentong Baru, Masai, Johor",
+            "date": "2026-11-8",
+            "details": "Program Titipan Ilmu Anak-Anak SPM Kampung Plentong Baru telah diadakan bertempat di Bilik Mesyuarat Tadika KEMAS, Kampung Plentong Baru bermula pada jam 9.30 pagi hingga 12.00 tengah hari. Program ini merupakan satu inisiatif kerjasama antara Komuniti Pemuda Kampung Plentong Baru, Rehabit Medicare (M) Sdn. Bhd. dan Persatuan Mahasiswa Anak Johor USIM (MAJU). Program ini bertujuan untuk menyantuni serta memberikan sokongan moral dan semangat kepada calon-calon Sijil Pelajaran Malaysia (SPM) dari Kampung Plentong Baru dalam menghadapi peperiksaan yang bakal menjelang. Selain itu, pemberian Exam Kit turut dilaksanakan sebagai salah satu bentuk sokongan dan persediaan kepada para calon bagi membantu mereka membuat persiapan menghadapi peperiksaan.",
+            "registration": ""
         },
         {
             "id": 2,
-            "clubId": 5,
-            "name": "MPP Leadership Townhall (Placeholder)",
+            "clubId": 1,
+            "name": "Jalinan Kasih Perantauan X Johor Youth Meet Up 2026",
             "poster": "[suspicious link removed]",
-            "venue": "Placeholder Hall",
-            "date": "2026-12-12",
-            "details": "Placeholder details for an MPP program.",
-            "registration": "[suspicious link removed]"
+            "venue": "MAEPS, Serdang, Selangor",
+            "date": "2026-11-29",
+            "details": "Program Jalinan Kasih Perantauan x Johor Youth Meet Up 2026 telah berlangsung dengan jayanya pada 29 November 2026 bertempat di MAEPS, Serdang, Selangor. Program ini telah menghimpunkan mahasiswa Anak Johor bersama mahasiswa daripada pelbagai Institusi Pengajian Tinggi (IPT) dalam usaha mengeratkan hubungan silaturahim, memperkukuh semangat kebersamaan serta membina jaringan antara mahasiswa perantauan.",
+            "registration": ""
         }
     ]
 }
