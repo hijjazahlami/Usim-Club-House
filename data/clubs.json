@@ -95,7 +95,54 @@
             "registration": ""
         },
         {
-            
+            "id": 3,
+            "clubId": 5,
+            "name": "Sesi Libat Urus dan Penyelarasan Organisasi Persatuan Mahasiswa Fakulti Sains & Teknologi 2026/2027",
+            "poster": "images/events/sekrefast1",
+            "venue": "Microsoft Teams",
+            "date": "2026-12-4",
+            "details": "Satu sesi penyelarasan bersama bagi menyatukan gerak kerja, memperjelas prosedur serta memperkukuh sinergi antara SekreFaST dan persatuan mahasiswa FST bagi sesi 2026/2027.",
+            "registration": ""
+        },
+        {
+            "id": 4,
+            "clubId": 5,
+            "name": "AceFast Dean's Award Faculty of Science and Technology Semester A251 & A252",
+            "poster": "images/events/sekrefast2",
+            "venue": "Dewan Kuliah Pusat 3, USIM",
+            "date": "2026-12-23",
+            "details": "The Faculty of Science and Technology Secretariat (SekreFaST) is pleased to organize the FST Dean's Award Ceremony (AceFaST) to celebrate FST students who achieved academic excellence in the previous session. Heartest congratulations to all recipients!",
+            "registration": "CLOSED"
+        },
+        {
+            "id": 5,
+            "clubId": 5,
+            "name": "Pertandingan Debat & Pidato IntraFast 2026",
+            "poster": "images/events/sekrefast3",
+            "venue": "Microsoft Teams & Fakulti Ekonomi dan Muamalat, USIM",
+            "date": "2026-04-12",
+            "details": "Pertandingan Debat dan Pidato IntraFaST 2026 is an annual intra-faculty public speaking and parliamentary debate competition organized by the Sekretariat Pelajar Fakulti Sains dan Teknologi (SekreFaST) in collaboration with the Faculty of Science and Technology (FST) at Universiti Sains Islam Malaysia (USIM). Designed to foster critical thinking, eloquent rhetoric, and the integration of Naqli and Aqli knowledge among science and technology undergraduates across Bahasa Melayu, English, and Bahasa Arab divisions, the program promotes healthy inter-program camaraderie while serving as the official talent-scouting platform to select and prepare FST’s representatives for Kejohanan Debat Piala Naib Canselor 2026 USIM.",
+            "registration": ""
+        },
+        {
+            "id": 6,
+            "clubId": 5,
+            "name": "Pertandingan Debat & Pidato IntraFast 2026",
+            "poster": "images/events/sekrefast3",
+            "venue": "Microsoft Teams & Fakulti Ekonomi dan Muamalat, USIM",
+            "date": "2026-04-12",
+            "details": "Pertandingan Debat dan Pidato IntraFaST 2026 is an annual intra-faculty public speaking and parliamentary debate competition organized by the Sekretariat Pelajar Fakulti Sains dan Teknologi (SekreFaST) in collaboration with the Faculty of Science and Technology (FST) at Universiti Sains Islam Malaysia (USIM). Designed to foster critical thinking, eloquent rhetoric, and the integration of Naqli and Aqli knowledge among science and technology undergraduates across Bahasa Melayu, English, and Bahasa Arab divisions, the program promotes healthy inter-program camaraderie while serving as the official talent-scouting platform to select and prepare FST’s representatives for Kejohanan Debat Piala Naib Canselor 2026 USIM.",
+            "registration": ""
+        },
+        {
+            "id": 7,
+            "clubId": 2,
+            "name": "Kejohanan Debat Piala Naib Canselor 2026",
+            "poster": "images/events/sekrefast3",
+            "venue": "Microsoft Teams & Fakulti Ekonomi dan Muamalat, USIM",
+            "date": "2026-04-12",
+            "details": "Pertandingan Debat dan Pidato IntraFaST 2026 is an annual intra-faculty public speaking and parliamentary debate competition organized by the Sekretariat Pelajar Fakulti Sains dan Teknologi (SekreFaST) in collaboration with the Faculty of Science and Technology (FST) at Universiti Sains Islam Malaysia (USIM). Designed to foster critical thinking, eloquent rhetoric, and the integration of Naqli and Aqli knowledge among science and technology undergraduates across Bahasa Melayu, English, and Bahasa Arab divisions, the program promotes healthy inter-program camaraderie while serving as the official talent-scouting platform to select and prepare FST’s representatives for Kejohanan Debat Piala Naib Canselor 2026 USIM.",
+            "registration": ""
         }
     ]
 }
