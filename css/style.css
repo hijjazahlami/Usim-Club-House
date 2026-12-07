@@ -8,6 +8,10 @@
 body {
     font-family: system-ui, -apple-system, sans-serif;
     background: #f5f7fa;
+    background-image: url('../images/bg-usim.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
     color: #1f2937;
     line-height: 1.6;
 }
