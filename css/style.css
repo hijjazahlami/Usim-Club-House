@@ -24,6 +24,7 @@ body {
 }
 
 .site-header {
+<<<<<<< HEAD
     background: #ffffff;
     border-bottom: 1px solid #e5e7eb;
     padding: 0.9rem 0;
@@ -66,6 +67,12 @@ body {
 .nav-search {
     display: inline-flex;
     align-items: center;
+=======
+    background: #0f4c81;
+    color: #ffffff;
+    padding: 0.25rem 0;
+    margin-bottom: 1rem;
+>>>>>>> 0583a117e0bd23cead1eb87e770b1359b5debf4a
 }
 
 .site-logo {
