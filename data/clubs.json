@@ -138,7 +138,7 @@
             "id": 7,
             "clubId": 3,
             "name": "KPO: Enmpowering Syabab Leader",
-            "poster": "images/events/debat1.jpg",
+            "poster": "images/events/permata1.jpg",
             "venue": "Nur Lembah Pangsun Eco Resort, Hulu Langat, Selangor",
             "date": "2026-11-7",
             "details": "Ayuh bersiap sedia untuk menimba ilmu, mengasah bakat kepimpinan serta memperkukuh kemahiran pengurusan organisasi. Semoga program ini menjadi platform untuk melahirkan pemimpin mahasiswa yang berwibawa dan berdaya saing.",
@@ -148,7 +148,7 @@
             "id": 8,
             "clubId": 3,
             "name": "Family Day: A Chapter to Remember",
-            "poster": "images/events/debat1.jpg",
+            "poster": "images/events/permata2.jpg",
             "venue": "Teluk Belanga Beach Resort, Pengkalan Balak, Melaka",
             "date": "2026-10-2",
             "details": "Let’s take a little break from our busy routines and spend some time bonding, laughing and creating unforgettable memories together as one big PERMATA family!",
@@ -158,11 +158,30 @@
             "id": 9,
             "clubId": 3,
             "name": "Program Siswa Xtream: Cabaran Berani dan Aktif",
-            "poster": "images/events/debat1.jpg",
+            "poster": "images/events/permata3.jpg",
             "venue": "Putrajaya Adventure Park",
             "date": "2026-07-12",
             "details": "Program Siswa Xtream: Cabaran Berani dan Aktif, sebuah program yang direka khas untuk membina keberanian, semangat kerjasama, kepimpinan serta ketahanan fizikal dan mental melalui pelbagai aktiviti lasak yang menyeronokkan.",
             "registration": ""
+        },
+        {
+            "id": 10,
+            "clubId": 6,
+            "name": "Dream On Run 2026",
+            "poster": "images/events/permata3.jpg",
+            "venue": "Putrajaya Adventure Park",
+            "date": "2026-07-12",
+            "details": "Program Siswa Xtream: Cabaran Berani dan Aktif, sebuah program yang direka khas untuk membina keberanian, semangat kerjasama, kepimpinan serta ketahanan fizikal dan mental melalui pelbagai aktiviti lasak yang menyeronokkan.",
+            "registration": ""
+        },
+        {
+            
+        },
+        {
+            
+        },
+        {
+            
         }
     ]
 }
