@@ -253,6 +253,46 @@
             "date": "2026-07-13",
             "details": "Program ini bertujuan menyemai nilai keprihatinan, mengeratkan ukhuwah serta memberi sokongan moral kepada penghuni pusat jagaan melalui pelbagai aktiviti yang bermanfaat dan bermakna.",
             "registration": ""
+        },
+        {
+            "id": 19,
+            "clubId": 7,
+            "name": "Eco Lestari Selangor: Alam Kita, Tanggungjawab Kita",
+            "poster": "images/events/unesco1.jpg",
+            "venue": "Bukit Jelutong, Eco Community Park, Selangor",
+            "date": "2026-06-13",
+            "details": "Satu tindakan kecil untuk alam, satu perubahan besar untuk masa depan.Kalau bukan kita yang menjaga alam, siapa lagi?",
+            "registration": ""
+        },
+        {
+            "id": 20,
+            "clubId": 7,
+            "name": "Embrace Circularity! A Recycling Future",
+            "poster": "images/events/unesco2.jpg",
+            "venue": "Pusat Pembangunan Insaniah (PPKI), USIM",
+            "date": "2026-06-22",
+            "details": "Sebelum masuk tong sampah, bagi peluang kedua kepada bahan-bahan tersebut! Bawa bahan kitar semula anda ke Embrace Circularity: A Recycling Future dan sama-sama kita buktikan bahawa perubahan besar bermula dengan tindakan yang kecil.",
+            "registration": ""
+        },
+        {
+            "id": 21,
+            "clubId": 7,
+            "name": "Recycle Materials Collection",
+            "poster": "images/events/unesco3.jpg",
+            "venue": "Dewan Tuanku Canselor (DTC), USIM",
+            "date": "2026-06-28",
+            "details": "Mari bersama-sama menyumbang ke arah persekitaran yang lebih bersih dan lestari dengan menyertai Program Pengumpulan Bahan Kitar Semula (Recycle Materials Collection. Setiap bahan yang dikitar semula mampu mengurangkan pencemaran dan membantu memelihara alam sekitar untuk generasi akan datang. Small Actions Today, Create a Cleaner Tomorrow!",
+            "registration": ""
+        },
+        {
+            "id": 22,
+            "clubId": 7,
+            "name": "Preserving Nature: Explore Our Heritage",
+            "poster": "images/events/unesco4.jpg",
+            "venue": "SK Bukit Tampoi (Asli), Dengkil, Selangor",
+            "date": "2026-06-27",
+            "details": "Alam yang terpelihara hari ini adalah warisan yang akan dinikmati pada masa hadapan. Jom luangkan sehari bersama kami dalam program Preserving Nature: Explore Our Heritage untuk meneroka keindahan alam semula jadi sambil menyantuni komuniti Orang Asli. Pelbagai aktiviti menarik menanti anda di samping memberi peluang untuk menyumbang kepada pemeliharaan alam dan pembangunan masyarakat.",
+            "registration": ""
         }
     ]
 }
