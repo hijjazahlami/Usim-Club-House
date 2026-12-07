@@ -10,7 +10,6 @@ foreach ($data['clubs'] ?? [] as $c) {
     }
 }
 
-// 1. REPLACED $clubEvents LINE WITH UPCOMING & PAST FILTERING/SORTING:
 $clubEvents = array_values(array_filter($data['events'] ?? [], fn($e) => (int)$e['clubId'] === $clubId));
 
 $today = date('Y-m-d');
@@ -53,7 +52,6 @@ usort($pastEvents, fn($a, $b) => strcmp($b['date'], $a['date']));
                 </div>
             </section>
 
-            <!-- 2. REPLACED THE SINGLE <section> WITH UPCOMING & PAST SECTIONS: -->
             <section class="section">
                 <h2>Upcoming Programs &amp; Events</h2>
                 <?php if (empty($upcomingEvents)): ?>
@@ -62,13 +60,17 @@ usort($pastEvents, fn($a, $b) => strcmp($b['date'], $a['date']));
                     <div class="event-grid">
                         <?php foreach ($upcomingEvents as $event): ?>
                             <article class="event-card">
-                                <img src="<?= htmlspecialchars($event['poster']) ?>" alt="<?= htmlspecialchars($event['name']) ?> poster">
+                                <?php if (!empty($event['poster'])): ?>
+                                    <img src="<?= htmlspecialchars($event['poster']) ?>" alt="<?= htmlspecialchars($event['name']) ?> poster">
+                                <?php endif; ?>
                                 <div class="event-body">
                                     <h3><?= htmlspecialchars($event['name']) ?></h3>
                                     <p><strong>Date:</strong> <?= htmlspecialchars($event['date']) ?></p>
                                     <p><strong>Venue:</strong> <?= htmlspecialchars($event['venue']) ?></p>
                                     <p><?= htmlspecialchars($event['details']) ?></p>
-                                    <a href="<?= htmlspecialchars($event['registration']) ?>" target="_blank" rel="noopener" class="btn">Register</a>
+                                    <?php if (!empty($event['registration'])): ?>
+                                        <a href="<?= htmlspecialchars($event['registration']) ?>" target="_blank" rel="noopener" class="btn">Register</a>
+                                    <?php endif; ?>
                                 </div>
                             </article>
                         <?php endforeach; ?>
@@ -77,15 +79,18 @@ usort($pastEvents, fn($a, $b) => strcmp($b['date'], $a['date']));
             </section>
 
             <section class="section">
-                <h2>Past Events</h2>
+                <h2>Past Programs &amp; Events</h2>
                 <?php if (empty($pastEvents)): ?>
-                    <p>No past events recorded.</p>
+                    <p>No past events recorded yet.</p>
                 <?php else: ?>
                     <div class="event-grid">
                         <?php foreach ($pastEvents as $event): ?>
                             <article class="event-card">
-                                <img src="<?= htmlspecialchars($event['poster']) ?>" alt="<?= htmlspecialchars($event['name']) ?> poster">
+                                <?php if (!empty($event['poster'])): ?>
+                                    <img src="<?= htmlspecialchars($event['poster']) ?>" alt="<?= htmlspecialchars($event['name']) ?> poster">
+                                <?php endif; ?>
                                 <div class="event-body">
+                                    <span class="badge">Completed</span>
                                     <h3><?= htmlspecialchars($event['name']) ?></h3>
                                     <p><strong>Date:</strong> <?= htmlspecialchars($event['date']) ?></p>
                                     <p><strong>Venue:</strong> <?= htmlspecialchars($event['venue']) ?></p>
