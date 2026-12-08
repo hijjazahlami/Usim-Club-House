@@ -1,5 +1,4 @@
-*
-{
+* {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
@@ -17,40 +16,35 @@ body {
     margin: 0 auto;
     padding: 0 1.25rem;
 }
-.header-content {
-    display: flex;
-    align-items: center;
-    gap: 1rem;
-}
 
+/* Header & Navbar */
 .site-header {
-<<<<<<< HEAD
     background: #ffffff;
     border-bottom: 1px solid #e5e7eb;
     padding: 0.9rem 0;
-    margin-bottom: 2rem;
-} 
+}
 
 .navbar {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 1.5rem; flex-wrap: wrap;
-} 
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
 
 .brand-logo img {
     height: 52px;
     width: auto;
     display: block;
-} 
-     
+}
+
 .nav-links {
     display: flex;
     align-items: center;
     gap: 1.75rem;
     flex-wrap: wrap;
-} 
-         
+}
+
 .nav-links a {
     color: #0f4c81;
     text-decoration: none;
@@ -59,54 +53,104 @@ body {
     letter-spacing: 0.03em;
     transition: opacity 0.15s ease;
 }
-                 
+
 .nav-links a:hover {
     opacity: 0.75;
-} 
-                     
+}
+
 .nav-search {
     display: inline-flex;
     align-items: center;
-=======
-    background: #0f4c81;
-    color: #ffffff;
-    padding: 0.25rem 0;
-    margin-bottom: 1rem;
->>>>>>> 0583a117e0bd23cead1eb87e770b1359b5debf4a
+    background: none;
+    border: none;
+    color: #0f4c81;
+    cursor: pointer;
+    padding: 0.25rem;
 }
 
-.site-logo {
-  height: 48px; 
-  width: auto;
-  object-fit: contain;
+.nav-search:hover {
+    opacity: 0.75;
 }
 
-.header-text h1 {
-  font-size: 1.5rem; 
-  line-height: 1.2;
+/* Expandable Homepage Search Bar */
+.header-search-bar {
+    display: none;
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid #e5e7eb;
+    position: relative;
 }
 
-.header-text p {
-  font-size: 0.9rem;
-  opacity: 0.9;
+.header-search-bar.open {
+    display: block;
 }
+
+.header-search-bar input {
+    width: 100%;
+    padding: 0.7rem 1rem;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 0.95rem;
+}
+
+.search-results {
+    display: none;
+    margin-top: 0.5rem;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    max-height: 260px;
+    overflow-y: auto;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+.search-results.visible {
+    display: block;
+}
+
+.search-result-item {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.65rem 1rem;
+    text-decoration: none;
+    color: #1f2937;
+    border-bottom: 1px solid #f3f4f6;
+}
+
+.search-result-item:last-child {
+    border-bottom: none;
+}
+
+.search-result-item:hover {
+    background: #f5f7fa;
+}
+
+.search-result-item img {
+    width: 32px;
+    height: 32px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
 .back-link {
-    color: #dbeafe;
+    color: #0f4c81;
     text-decoration: none;
     font-size: 0.95rem;
+    font-weight: 600;
 }
 
 .section {
     margin-bottom: 2.5rem;
 }
-     
+
 .section h2 {
     margin-bottom: 1rem;
     font-size: 1.4rem;
 }
 
 /* Moving Logo Carousel */
- .carousel-wrapper {
+.carousel-wrapper {
     overflow: hidden;
     background: #ffffff;
     border-radius: 12px;
@@ -126,8 +170,12 @@ body {
 }
 
 @keyframes scroll-logos {
-    0% { transform: translateX(0); }
-    100% { transform: translateX(-50%); }
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
 }
 
 .carousel-item {
@@ -154,30 +202,34 @@ body {
     text-align: center;
 }
 
-/* Category &amp; Club Grids */
+/* Category & Club Grids */
 .category-grid,
 .club-grid,
 .event-grid {
-    display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
     gap: 1.25rem;
 }
 
-.category-card,
-.club-tile,
-.event-card {
+.category-card {
+    display: block;
     background: #ffffff;
     border-radius: 12px;
-    padding: 1.25rem;
+    padding: 1.5rem;
     text-decoration: none;
-    color: inherit;
+    color: #1f2937;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
     transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
 
-.category-card:hover,
- .club-tile:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+.category-card h3 {
+    margin-bottom: 0.45rem;
+    color: #0f4c81;
+}
+
+.category-card p {
+    font-size: 0.92rem;
+    color: #4b5563;
 }
 
 .club-tile {
@@ -185,6 +237,19 @@ body {
     flex-direction: column;
     align-items: center;
     text-align: center;
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 1.25rem;
+    text-decoration: none;
+    color: #1f2937;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.category-card:hover,
+.club-tile:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
 }
 
 .club-tile img {
@@ -195,7 +260,7 @@ body {
     margin-bottom: 0.75rem;
 }
 
-/* Club Profile &amp; Events */
+/* Club Profile & Events */
 .club-profile {
     display: flex;
     flex-wrap: wrap;
@@ -216,8 +281,15 @@ body {
 }
 
 .event-card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
     padding: 0;
     overflow: hidden;
+    text-decoration: none;
+    color: inherit;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12), 0 2px 6px rgba(0, 0, 0, 0.06);
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
 }
 
 .event-card img {
@@ -226,8 +298,32 @@ body {
     object-fit: cover;
 }
 
+.event-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 28px rgba(0, 0, 0, 0.16), 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
 .event-body {
     padding: 1.25rem;
+}
+
+.past-event-card {
+    opacity: 0.85;
+}
+
+.past-event-card img {
+    filter: grayscale(25%);
+}
+
+.badge-past {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #4b5563;
+    background: #e5e7eb;
+    padding: 0.2rem 0.55rem;
+    border-radius: 999px;
+    margin-bottom: 0.5rem;
 }
 
 .btn {
@@ -254,21 +350,84 @@ body {
     font-size: 0.95rem;
 }
 
-.past-event-card {
-    opacity: 0.85;
+/* Background Image Behind Page (Excluding Header) */
+.page-bg {
+    background: url('../images/usimcampus.jpg') center / cover fixed no-repeat;
+    padding: 2rem 1rem 3rem;
+    min-height: calc(100vh - 82px);
 }
 
-.past-event-card img {
-    filter: grayscale(25%);
+/* Frosted-Glass Center Container */
+.content-glass {
+    background: rgba(255, 255, 255, 0.35);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-radius: 16px;
+    padding: 2rem 1.75rem;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
 }
 
-.badge-past {
+/* Upcoming Events Carousel */
+.event-carousel-track {
+    animation-duration: 28s;
+    padding: 0 1rem;
+}
+
+.event-carousel-item {
+    display: flex;
+    flex-direction: column;
+    width: 240px;
+    flex-shrink: 0;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    overflow: hidden;
+    text-decoration: none;
+    color: inherit;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.event-carousel-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+.event-carousel-item img {
+    width: 100%;
+    height: 130px;
+    object-fit: cover;
+}
+
+.event-carousel-info {
+    padding: 0.85rem;
+}
+
+.event-date {
     display: inline-block;
     font-size: 0.75rem;
-    font-weight: 600;
-    color: #4b5563;
-    background: #e5e7eb;
-    padding: 0.2rem 0.55rem;
+    font-weight: 700;
+    color: #0f4c81;
+    background: #e0edff;
+    padding: 0.15rem 0.5rem;
     border-radius: 999px;
-    margin-bottom: 0.5rem;
+    margin-bottom: 0.4rem;
+}
+
+.event-carousel-info h3 {
+    font-size: 0.95rem;
+    margin-bottom: 0.2rem;
+}
+
+.event-host {
+    font-size: 0.8rem;
+    color: #6b7280;
+}
+
+/* Inner Event Section Container (Blue Doodle Areas) */
+.events-section-box {
+    background: rgba(255, 255, 255, 0.92);
+    border: 1px solid rgba(255, 255, 255, 0.95);
+    border-radius: 14px;
+    padding: 1.5rem;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
 }
