@@ -39,69 +39,73 @@ usort($pastEvents, fn($a, $b) => strcmp($b['date'], $a['date']));
         </div>
     </header>
 
-    <main class="container">
-        <?php if (!$club): ?>
-            <p>Club not found. <a href="index.php">Return home</a>.</p>
-        <?php else: ?>
-            <section class="club-profile">
-                <img src="<?= htmlspecialchars($club['logo']) ?>" alt="<?= htmlspecialchars($club['name']) ?> logo" class="club-profile-logo">
-                <div>
-                    <h1><?= htmlspecialchars($club['name']) ?></h1>
-                    <p><?= htmlspecialchars($club['description']) ?></p>
-                    <p><strong>Contact:</strong> <?= htmlspecialchars($club['contact']) ?></p>
-                </div>
-            </section>
+    <div class="page-bg">
+        <main class="container content-glass">
+            <?php if (!$club): ?>
+                <p>Club not found. <a href="index.php">Return home</a>.</p>
+            <?php else: ?>
+                <section class="club-profile">
+                    <img src="<?= htmlspecialchars($club['logo']) ?>" alt="<?= htmlspecialchars($club['name']) ?> logo" class="club-profile-logo">
+                    <div>
+                        <h1><?= htmlspecialchars($club['name']) ?></h1>
+                        <p><?= htmlspecialchars($club['description']) ?></p>
+                        <p><strong>Contact:</strong> <?= htmlspecialchars($club['contact']) ?></p>
+                    </div>
+                </section>
 
-            <section class="section">
-                <h2>Upcoming Programs &amp; Events</h2>
-                <?php if (empty($upcomingEvents)): ?>
-                    <p>No upcoming events listed yet.</p>
-                <?php else: ?>
-                    <div class="event-grid">
-                        <?php foreach ($upcomingEvents as $event): ?>
-                            <article class="event-card">
-                                <?php if (!empty($event['poster'])): ?>
-                                    <img src="<?= htmlspecialchars($event['poster']) ?>" alt="<?= htmlspecialchars($event['name']) ?> poster">
-                                <?php endif; ?>
-                                <div class="event-body">
-                                    <h3><?= htmlspecialchars($event['name']) ?></h3>
-                                    <p><strong>Date:</strong> <?= htmlspecialchars($event['date']) ?></p>
-                                    <p><strong>Venue:</strong> <?= htmlspecialchars($event['venue']) ?></p>
-                                    <p><?= htmlspecialchars($event['details']) ?></p>
-                                    <?php if (!empty($event['registration'])): ?>
-                                        <a href="<?= htmlspecialchars($event['registration']) ?>" target="_blank" rel="noopener" class="btn">Register</a>
+                <!-- Upcoming Programs & Events -->
+                <section class="section events-section-box">
+                    <h2>Upcoming Programs &amp; Events</h2>
+                    <?php if (empty($upcomingEvents)): ?>
+                        <p>No upcoming events listed yet.</p>
+                    <?php else: ?>
+                        <div class="event-grid">
+                            <?php foreach ($upcomingEvents as $event): ?>
+                                <article class="event-card">
+                                    <?php if (!empty($event['poster'])): ?>
+                                        <img src="<?= htmlspecialchars($event['poster']) ?>" alt="<?= htmlspecialchars($event['name']) ?> poster">
                                     <?php endif; ?>
-                                </div>
-                            </article>
-                        <?php endforeach; ?>
-                    </div>
-                <?php endif; ?>
-            </section>
+                                    <div class="event-body">
+                                        <h3><?= htmlspecialchars($event['name']) ?></h3>
+                                        <p><strong>Date:</strong> <?= htmlspecialchars($event['date']) ?></p>
+                                        <p><strong>Venue:</strong> <?= htmlspecialchars($event['venue']) ?></p>
+                                        <p><?= htmlspecialchars($event['details']) ?></p>
+                                        <?php if (!empty($event['registration'])): ?>
+                                            <a href="<?= htmlspecialchars($event['registration']) ?>" target="_blank" rel="noopener" class="btn">Register</a>
+                                        <?php endif; ?>
+                                    </div>
+                                </article>
+                            <?php endforeach; ?>
+                        </div>
+                    <?php endif; ?>
+                </section>
 
-            <section class="section">
-                <h2>Past Programs &amp; Events</h2>
-                <?php if (empty($pastEvents)): ?>
-                    <p>No past events recorded yet.</p>
-                <?php else: ?>
-                    <div class="event-grid">
-                        <?php foreach ($pastEvents as $event): ?>
-                            <article class="event-card">
-                                <?php if (!empty($event['poster'])): ?>
-                                    <img src="<?= htmlspecialchars($event['poster']) ?>" alt="<?= htmlspecialchars($event['name']) ?> poster">
-                                <?php endif; ?>
-                                <div class="event-body">
-                                    <span class="badge">Completed</span>
-                                    <h3><?= htmlspecialchars($event['name']) ?></h3>
-                                    <p><strong>Date:</strong> <?= htmlspecialchars($event['date']) ?></p>
-                                    <p><strong>Venue:</strong> <?= htmlspecialchars($event['venue']) ?></p>
-                                    <p><?= htmlspecialchars($event['details']) ?></p>
-                                </div>
-                            </article>
-                        <?php endforeach; ?>
-                    </div>
-                <?php endif; ?>
-            </section>
-        <?php endif; ?>
-    </main>
+                <!-- Past Programs & Events -->
+                <section class="section events-section-box" style="margin-bottom: 0;">
+                    <h2>Past Programs &amp; Events</h2>
+                    <?php if (empty($pastEvents)): ?>
+                        <p>No past events recorded yet.</p>
+                    <?php else: ?>
+                        <div class="event-grid">
+                            <?php foreach ($pastEvents as $event): ?>
+                                <article class="event-card past-event-card">
+                                    <?php if (!empty($event['poster'])): ?>
+                                        <img src="<?= htmlspecialchars($event['poster']) ?>" alt="<?= htmlspecialchars($event['name']) ?> poster">
+                                    <?php endif; ?>
+                                    <div class="event-body">
+                                        <span class="badge-past">Completed</span>
+                                        <h3><?= htmlspecialchars($event['name']) ?></h3>
+                                        <p><strong>Date:</strong> <?= htmlspecialchars($event['date']) ?></p>
+                                        <p><strong>Venue:</strong> <?= htmlspecialchars($event['venue']) ?></p>
+                                        <p><?= htmlspecialchars($event['details']) ?></p>
+                                    </div>
+                                </article>
+                            <?php endforeach; ?>
+                        </div>
+                    <?php endif; ?>
+                </section>
+            <?php endif; ?>
+        </main>
+    </div>
 </body>
 </html>
