@@ -1,81 +1,92 @@
-<?php
-$data = json_decode(file_get_contents(__DIR__ . '/data/clubs.json'), true);
-$catId = $_GET['cat'] ?? '';
-
-$selectedCategory = null;
-foreach ($data['categories'] ?? [] as $cat){
-    if ($cat['id'] === $catId) {
-        $selectedCategory = $cat;
-        break;
-    }
-}
-
-$filteredClubs = array_values(array_filter($data['clubs'] ?? [], fn($c) => $c['categoryId'] === $catId));
-$isDirectEvents = !empty($selectedCategory['directToEvents']);
-
-$mppEvents = [];
-if ($isDirectEvents && !empty($filteredClubs)) {
-    $mppClubIds = array_column($filteredClubs, 'id');
-    $mppEvents = array_values(array_filter($data['events'] ?? [], fn($e) => in_array($e['clubId'], $mppClubIds)));
-}
-?>
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title><?= htmlspecialchars($selectedCategory['name'] ?? 'Category') ?> - USIM Club House</title>
+    <title>Category - USIM Club House</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <header class="site-header">
-        <div class="container">
-            <a href="index.php" class="back-link">&larr; Back to Home</a>
-            <h1><?= htmlspecialchars($selectedCategory['name'] ?? 'Category Not Found') ?></h1>
-            <?php if ($selectedCategory): ?>
-                <p><?= htmlspecialchars($selectedCategory['description']) ?></p>
-            <?php endif; ?>
+        <div class="container" id="categoryHeader">
+            <a href="index.html" class="back-link">&larr; Back to Home</a>
+            <h1 id="categoryTitle">Loading...</h1>
         </div>
     </header>
 
-    <main class="container">
-        <?php if (!$selectedCategory): ?>
-            <p>Category not found. <a href="index.php">Return home</a>.</p>
+    <main class="container" id="categoryMain"></main>
 
-        <?php elseif ($isDirectEvents): ?>
-            <h2>Programs &amp; Events</h2>
-            <div class="event-grid">
-                <?php foreach ($mppEvents as $event): ?>
-                    <article class="event-card">
-                        <img src="<?= htmlspecialchars($event['poster']) ?>" alt="<?= htmlspecialchars($event['name']) ?> poster">
-                        <div class="event-body">
-                            <h3><?= htmlspecialchars($event['name']) ?></h3>
-                            <p><strong>Date:</strong> <?= htmlspecialchars($event['date']) ?></p>
-                            <p><strong>Venue:</strong> <?= htmlspecialchars($event['venue']) ?></p>
-                            <p><?= htmlspecialchars($event['details']) ?></p>
-                            <a href="<?= htmlspecialchars($event['registration']) ?>" target="_blank" rel="noopener" class="btn">Register Now</a>
+    <script>
+        function escapeHtml(str) {
+            return String(str ?? '').replace(/[&<>"']/g, m => ({
+                '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+            }[m]));
+        }
+
+        const params = new URLSearchParams(window.location.search);
+        const catId = params.get('cat') || '';
+
+        fetch('data/clubs.json')
+            .then(res => res.json())
+            .then(data => {
+                const selectedCategory = (data.categories || []).find(cat => cat.id === catId);
+                const header = document.getElementById('categoryHeader');
+                const main = document.getElementById('categoryMain');
+
+                if (!selectedCategory) {
+                    document.title = 'Category - USIM Club House';
+                    document.getElementById('categoryTitle').textContent = 'Category Not Found';
+                    main.innerHTML = `<p>Category not found. <a href="index.html">Return home</a>.</p>`;
+                    return;
+                }
+
+                document.title = `${selectedCategory.name} - USIM Club House`;
+                document.getElementById('categoryTitle').textContent = selectedCategory.name;
+                header.innerHTML += `<p>${escapeHtml(selectedCategory.description)}</p>`;
+
+                const filteredClubs = (data.clubs || []).filter(c => c.categoryId === catId);
+                const isDirectEvents = Boolean(selectedCategory.directToEvents);
+
+                if (isDirectEvents) {
+                    const mppClubIds = new Set(filteredClubs.map(c => c.id));
+                    const mppEvents = (data.events || []).filter(e => mppClubIds.has(e.clubId));
+
+                    main.innerHTML = `
+                        <h2>Programs &amp; Events</h2>
+                        <div class="event-grid">
+                            ${mppEvents.map(event => `
+                                <article class="event-card">
+                                    <img src="${escapeHtml(event.poster)}" alt="${escapeHtml(event.name)} poster">
+                                    <div class="event-body">
+                                        <h3>${escapeHtml(event.name)}</h3>
+                                        <p><strong>Date:</strong> ${escapeHtml(event.date)}</p>
+                                        <p><strong>Venue:</strong> ${escapeHtml(event.venue)}</p>
+                                        <p>${escapeHtml(event.details)}</p>
+                                        <a href="${escapeHtml(event.registration)}" target="_blank" rel="noopener" class="btn">Register Now</a>
+                                    </div>
+                                </article>
+                            `).join('')}
                         </div>
-                    </article>
-                <?php endforeach; ?>
-            </div>
+                    `;
+                } else {
+                    main.innerHTML = `
+                        <div class="search-bar">
+                            <input type="text" id="clubSearch" placeholder="Search clubs in this category...">
+                        </div>
+                        <div class="club-grid" id="clubGrid">
+                            ${filteredClubs.map(club => `
+                                <a href="club.html?id=${encodeURIComponent(club.id)}" class="club-tile" data-name="${escapeHtml(club.name.toLowerCase())}">
+                                    <img src="${escapeHtml(club.logo)}" alt="${escapeHtml(club.name)} logo">
+                                    <h3>${escapeHtml(club.name)}</h3>
+                                </a>
+                            `).join('')}
+                        </div>
+                    `;
+                }
 
-        <?php else: ?>
-            <div class="search-bar">
-                <input type="text" id="clubSearch" placeholder="Search clubs in this category...">
-            </div>
-
-            <div class="club-grid" id="clubGrid">
-                <?php foreach ($filteredClubs as $club): ?>
-                    <a href="club.php?id=<?= urlencode($club['id']) ?>" class="club-tile" data-name="<?= htmlspecialchars(strtolower($club['name'])) ?>">
-                        <img src="<?= htmlspecialchars($club['logo']) ?>" alt="<?= htmlspecialchars($club['name']) ?> logo">
-                        <h3><?= htmlspecialchars($club['name']) ?></h3>
-                    </a>
-                <?php endforeach; ?>
-            </div>
-        <?php endif; ?>
-    </main>
-
+                document.dispatchEvent(new Event('dataLoaded'));
+            });
+    </script>
     <script src="js/main.js"></script>
 </body>
 </html>
