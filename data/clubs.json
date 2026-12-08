@@ -1,9 +1,9 @@
 {
     "categories": [
-        { "id": "hep", "name": "HEP", "description": "Clubs under Hal Ehwal Pelajar (Placeholder)" },
-        { "id": "faculty", "name": "Faculty", "description": "Faculty-based student clubs (Placeholder)" },
-        { "id": "ppki", "name": "PPKI", "description": "Kelab PPKI" },
-        { "id": "anak-negeri", "name": "Kelab Malaysiaku", "description": "State-based student associations" }
+        { "id": "hep", "name": "HEPA", "description": "Kelab-kelab di bawah Pusat Hal Ehwal Pelajar dan Alumni (HEPA)" },
+        { "id": "faculty", "name": "Fakulti", "description": "Persatuan-persatuan di bawah fakulti." },
+        { "id": "ppki", "name": "PPKI", "description": "Kelab-kelab di bawah Pusat Pembangunan Insaniah (PPKI)" },
+        { "id": "anak-negeri", "name": "Kelab Malaysiaku", "description": "Kelab Anak Negeri Mahasiswa" }
     ], 
     
     "clubs": [
