@@ -352,7 +352,7 @@ body {
 
 /* Background Image Behind Page (Excluding Header) */
 .page-bg {
-    background: url('../images/usimcampus.jpg') center / cover fixed no-repeat;
+    background: url('../images/usimcampus.png') center / cover fixed no-repeat;
     padding: 2rem 1rem 3rem;
     min-height: calc(100vh - 82px);
 }
